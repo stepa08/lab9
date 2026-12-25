@@ -12,7 +12,9 @@ all_words = set(words)  # Множество всех уникальных сл�
 # Множество слов, которые встречаются больше одного раза
 repeated = {word for word in all_words if words.count(word) > 1}
 
-# Уникальные = все слова минус повторяющиеся
+# находим разность множеств
 unique_words = all_words - repeated
 
-print(unique_words)
+print(f"{unique_words} - слова которые встречаются один раз, повторяющихся слов нет")
+print(f"{all_words} - убрали все дубликаты")
+print(f"{repeated} - слова, встречающиеся больше 1 раза")
